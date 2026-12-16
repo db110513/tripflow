@@ -1,0 +1,7 @@
+node_modules/
+backend/node_modules/
+backend/.env
+.env
+adminToken.txt
+frontend/build/
+frontend/.dart_tool/
